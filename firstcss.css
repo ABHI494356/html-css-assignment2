@@ -1,0 +1,23 @@
+html{
+    font-size: 32px;
+}
+
+.container{
+    border:1px dashed;
+    text-align: center;
+    background-color: burlywood;
+    height: 30vh;
+    width: 40vw;
+}
+
+#main{
+    font-size:60px;
+    background-color: aqua;
+}
+
+.paragraph{
+    font-size: 1rem;
+}
+img{
+    text-align: center;
+}

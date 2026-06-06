@@ -1,0 +1,47 @@
+*{
+
+}
+
+.main{
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    height: 350px;
+    width:280px;
+    border:2px solid black;
+
+}
+
+.img img{
+     height: 350px;
+    width:400px;
+}
+
+.item{
+    margin-top:6px ;
+
+}
+
+.item h1{
+    font-size: 30px;
+}
+
+.item p{
+    font-size: 18px;
+    margin-left: 15px;
+}
+.item .btn{
+    width: 250px;
+    height: 20px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: black;
+    color: aliceblue;
+    border: 2px solid black;
+    border-radius: 5px;
+}

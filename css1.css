@@ -1,0 +1,6 @@
+.box{
+    padding:50px;
+    border-color:red;
+    border: 2px dashed;
+    display:inline-block;
+}
